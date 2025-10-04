@@ -1,0 +1,132 @@
+@font-face {
+    font-family: "SuperWoobly";
+    src: url(./SuperWoobly-8MJlz.ttf);
+}
+
+@font-face {
+    font-family: "Gradzy";
+    src: url(./Gradzy-3lx13.otf);
+}
+
+@font-face {
+    font-family: "Mitchel";
+    src: url(./Mitchel-GO76G.otf);
+}
+
+@font-face {
+    font-family: "BlackMountain";
+    src: url(./BlackMountain-vmlBZ.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Mitchel";
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color:#fff;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* Left side links */
+.nav-left {
+  display: flex;
+  gap: 20px;
+}
+
+/* Brand/Logo (center) */
+.nav-center {
+    font-family: Gradzy;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+/* Right side links */
+.nav-right {
+  display: flex;
+  gap: 20px;
+}
+
+/* Remove underline from links */
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+
+#main>h1{
+    font-family: "SuperWoobly";
+    font-size : 250px;
+    font-weight: 400;
+}
+
+#btmleft {
+    width: 300px;
+    position: absolute;
+    bottom: 15%;
+    left: 3%;
+}
+#btmleft h2{
+    font-size: 40px;
+    margin-top: 5px;
+}
+#btmleft p{
+    font-size: 18;
+    margin-top: 5px;
+}
+
+#btmleft h3 {
+    margin-top: 10px;
+}
+
+#bottombar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px 50px;
+}
+
+#bottombar a {
+    color: black;
+    font-size: 22px;
+}
+
+#main > img{
+    position: absolute;
+    height: 350px;
+}
+#main #first{
+    height: 300px;
+    top: 50%;
+    left: 57%;
+}
+#main #second{
+    height: 350px;
+    top: 35%;
+    left: 46%;
+}
+#main #third{
+    height: 350px;
+    top: 40%;
+    left: 70%;
+}
